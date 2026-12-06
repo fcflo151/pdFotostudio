@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="100" fill="#1d4ed8"/><rect x="126" y="80" width="260" height="352" rx="24" fill="white"/><path d="M160 300l65-80 55 60 35-40 38 60z" fill="#60a5fa"/><circle cx="310" cy="170" r="28" fill="#60a5fa"/><path d="M166 360h180" stroke="#1d4ed8" stroke-width="20" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="14" y="10" width="32" height="46" rx="7" fill="#dc2626" />
+  <path
+    d="M21 6h18l11 11v29a6 6 0 0 1-6 6H21a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6Z"
+    fill="#f8fafc"
+    stroke="#e2e8f0"
+    stroke-width="1.5"
+  />
+  <path d="M39 6v7a4 4 0 0 0 4 4h7" fill="#e2e8f0" />
+  <rect x="22" y="13" width="12" height="3.5" rx="1.75" fill="#dc2626" />
+  <rect x="27" y="21" width="17" height="3.5" rx="1.75" fill="#dc2626" />
+  <rect x="27" y="27.5" width="17" height="3.5" rx="1.75" fill="#dc2626" />
+  <rect x="27" y="34" width="17" height="3.5" rx="1.75" fill="#dc2626" />
+  <rect x="22" y="40.5" width="15" height="3.5" rx="1.75" fill="#dc2626" />
+  <rect x="5" y="23" width="23" height="14" rx="4" fill="#dc2626" />
+  <text
+    x="16.5"
+    y="33"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="9"
+    font-weight="700"
+    letter-spacing="0.4"
+  >
+    PDF
+  </text>
+</svg>
